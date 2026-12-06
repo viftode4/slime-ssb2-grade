@@ -1,0 +1,2 @@
+[{"sheet":"WACC","cell":"D10","formula":"=AVERAGE(H9:M9)"},
+{"sheet":"Synergies","cell":"Q17","formula":"=+Q15*Q16"}]

@@ -1,0 +1,1 @@
+[{"sheet":"WACC","cell":"C22","formula":"=C21*(1-C7)+C14*(1-$C17)*C7"}]

@@ -1,0 +1,40 @@
+name: grade
+on: workflow_dispatch
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "ids=$(ls edits | sed 's/.json//' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  grade:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.list.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: deps
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-calc jq
+      - name: dataset
+        run: curl -fL -o data/ssb2-09-10.zip https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2/resolve/5a2215ed4121945ab09d8723df2995602090b042/spreadsheetbench-v2-09-10.zip
+      - name: grade
+        env:
+          ID: ${{ matrix.id }}
+        run: |
+          chmod +x tools/pipeline.sh
+          mkdir -p out
+          OUTROOT=/tmp/o tools/pipeline.sh "$ID" "edits/$ID.json" 2>&1 | tee "out/$ID.txt"
+          cp /tmp/o/$ID/final.xlsx "out/$ID.xlsx" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: res-${{ matrix.id }}
+          path: out/

@@ -24,7 +24,7 @@ jobs:
       - name: deps
         run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-calc jq
       - name: dataset
-        run: curl -fL --retry 8 --retry-all-errors --retry-delay 15 -o data/ssb2-09-10.zip https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2/resolve/5a2215ed4121945ab09d8723df2995602090b042/spreadsheetbench-v2-09-10.zip
+        run: mkdir -p data && curl -fL --retry 8 --retry-all-errors --retry-delay 15 -o data/ssb2-09-10.zip https://huggingface.co/datasets/KAKA22/SpreadsheetBench-v2/resolve/5a2215ed4121945ab09d8723df2995602090b042/spreadsheetbench-v2-09-10.zip
       - name: grade
         env:
           ID: ${{ matrix.id }}

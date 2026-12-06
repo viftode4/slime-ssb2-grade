@@ -1,0 +1,1 @@
+[{"sheet":"Line Item Metrics","cell":"L24","formula":"=L14/AVERAGE('Balance Sheet'!M27:N27)"}]

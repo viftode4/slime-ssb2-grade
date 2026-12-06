@@ -1,0 +1,127 @@
+[
+ {
+  "sheet": "Balance Sheet",
+  "cell": "J22",
+  "formula": "='PP&E, Debt, NWC'!D23"
+ },
+ {
+  "sheet": "Balance Sheet",
+  "cell": "K22",
+  "formula": "='PP&E, Debt, NWC'!E23"
+ },
+ {
+  "sheet": "Balance Sheet",
+  "cell": "L22",
+  "formula": "='PP&E, Debt, NWC'!F23"
+ },
+ {
+  "sheet": "Balance Sheet",
+  "cell": "M22",
+  "formula": "='PP&E, Debt, NWC'!G23"
+ },
+ {
+  "sheet": "Balance Sheet",
+  "cell": "N22",
+  "formula": "='PP&E, Debt, NWC'!H23"
+ },
+ {
+  "sheet": "Cash Flow Statement",
+  "cell": "D15",
+  "formula": "='PP&E, Debt, NWC'!I12"
+ },
+ {
+  "sheet": "Cash Flow Statement",
+  "cell": "E15",
+  "formula": "='PP&E, Debt, NWC'!J12"
+ },
+ {
+  "sheet": "Cash Flow Statement",
+  "cell": "F15",
+  "formula": "='PP&E, Debt, NWC'!K12"
+ },
+ {
+  "sheet": "Cash Flow Statement",
+  "cell": "G15",
+  "formula": "='PP&E, Debt, NWC'!L12"
+ },
+ {
+  "sheet": "Cash Flow Statement",
+  "cell": "H15",
+  "formula": "='PP&E, Debt, NWC'!M12"
+ },
+ {
+  "sheet": "Income Statement",
+  "cell": "J26",
+  "formula": "=-'PP&E, Debt, NWC'!D73"
+ },
+ {
+  "sheet": "Income Statement",
+  "cell": "K26",
+  "formula": "=-'PP&E, Debt, NWC'!E73"
+ },
+ {
+  "sheet": "Income Statement",
+  "cell": "L26",
+  "formula": "=-'PP&E, Debt, NWC'!F73"
+ },
+ {
+  "sheet": "Income Statement",
+  "cell": "M26",
+  "formula": "=-'PP&E, Debt, NWC'!G73"
+ },
+ {
+  "sheet": "Income Statement",
+  "cell": "N26",
+  "formula": "=-'PP&E, Debt, NWC'!H73"
+ },
+ {
+  "sheet": "LBO Analysis",
+  "cell": "E5",
+  "formula": "='Income Statement'!J23"
+ },
+ {
+  "sheet": "LBO Analysis",
+  "cell": "F5",
+  "formula": "='Income Statement'!K23"
+ },
+ {
+  "sheet": "LBO Analysis",
+  "cell": "G5",
+  "formula": "='Income Statement'!L23"
+ },
+ {
+  "sheet": "LBO Analysis",
+  "cell": "H5",
+  "formula": "='Income Statement'!M23"
+ },
+ {
+  "sheet": "LBO Analysis",
+  "cell": "I5",
+  "formula": "='Income Statement'!N23"
+ },
+ {
+  "sheet": "DCF",
+  "cell": "C15",
+  "formula": "='Income Statement'!J25"
+ },
+ {
+  "sheet": "DCF",
+  "cell": "D15",
+  "formula": "='Income Statement'!K25"
+ },
+ {
+  "sheet": "DCF",
+  "cell": "E15",
+  "formula": "='Income Statement'!L25"
+ },
+ {
+  "sheet": "DCF",
+  "cell": "F15",
+  "formula": "='Income Statement'!M25"
+ },
+ {
+  "sheet": "DCF",
+  "cell": "G15",
+  "formula": "='Income Statement'!N25"
+ }
+]

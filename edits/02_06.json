@@ -1,2 +1,5 @@
 [{"sheet":"Merger Model","cell":"C15","formula":"=+'Exhibit 6'!F33"},
-{"sheet":"Synergies","cell":"Q11","formula":"='Exhibit 8b'!$D$7"}]
+{"sheet":"Synergies","cell":"Q17","formula":"=+Q15*Q16"},
+{"sheet":"Synergies","cell":"Q11","formula":"='Exhibit 8b'!$D$7"},
+{"sheet":"DCF","cell":"G12","formula":"='Exhibit 1'!B21+'Exhibit 1'!B14+'Exhibit 1'!B17"},
+{"sheet":"DCF","cell":"H12","formula":"='Exhibit 1'!C21+'Exhibit 1'!C14+'Exhibit 1'!C17"}]

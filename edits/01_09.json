@@ -1,1 +1,9 @@
-[{"sheet": "Ex 5 - M&A", "cell": "C19", "formula": "=+CHOOSE($C$4,J19,Q19,X19)"}, {"sheet": "Ex 5 - M&A", "cell": "D19", "formula": "=+CHOOSE($C$4,K19,R19,Y19)"}, {"sheet": "Ex 5 - M&A", "cell": "E19", "formula": "=+CHOOSE($C$4,L19,S19,Z19)"}, {"sheet": "Ex 5 - M&A", "cell": "F19", "formula": "=+CHOOSE($C$4,M19,T19,AA19)"}, {"sheet": "Ex 5 - M&A", "cell": "G19", "formula": "=+CHOOSE($C$4,N19,U19,AB19)"}, {"sheet": "Ex 1 - LBO", "cell": "Q78", "formula": "=Q73*($C$47+Q52)"}, {"sheet": "Ex 1 - LBO", "cell": "R78", "formula": "=R73*($C$47+R52)"}, {"sheet": "Ex 1 - LBO", "cell": "S78", "formula": "=S73*($C$47+S52)"}, {"sheet": "Ex 1 - LBO", "cell": "T78", "formula": "=T73*($C$47+T52)"}, {"sheet": "Ex 1 - LBO", "cell": "U78", "formula": "=U73*($C$47+U52)"}, {"sheet": "Ex 1 - LBO", "cell": "AC21", "formula": "=U89"}]
+[
+{"sheet":"Ex 1 - LBO","cell":"R78","formula":"=R73*($C$47+R52)"},
+{"sheet":"Ex 1 - LBO","cell":"S78","formula":"=S73*($C$47+S52)"},
+{"sheet":"Ex 1 - LBO","cell":"T78","formula":"=T73*($C$47+T52)"},
+{"sheet":"Ex 1 - LBO","cell":"U78","formula":"=U73*($C$47+U52)"},
+{"sheet":"Ex 4 - Organic Operating Model","cell":"O22","formula":"=+N22+($R$22-$N$22)/4"},
+{"sheet":"Ex 4 - Organic Operating Model","cell":"P22","formula":"=+O22+($R$22-$N$22)/4"},
+{"sheet":"Ex 4 - Organic Operating Model","cell":"Q22","formula":"=+P22+($R$22-$N$22)/4"}
+]

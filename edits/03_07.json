@@ -1,3 +1,0 @@
-[{"sheet":"LBO","cell":"C10","formula":"=INDEX('Ex 10 - Proj. Income Statement'!C:C,MATCH(\"EBITDA\",'Ex 10 - Proj. Income Statement'!B:B,0))"},
-{"sheet":"LBO","cell":"C35","formula":"=INDEX('Ex 12 - Debt Schedule'!E:E,MATCH(\"Senior Secured Term Loan B\",'Ex 12 - Debt Schedule'!B:B,0))"},
-{"sheet":"LBO","cell":"C39","formula":"=INDEX('Ex 12 - Debt Schedule'!E:E,MATCH(\"Senior unsecured notes\",'Ex 12 - Debt Schedule'!B:B,0))"}]
